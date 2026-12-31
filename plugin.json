@@ -1,0 +1,29 @@
+{
+  "name": "Knotz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Knoz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "KNOTZ",
+  "knobs": [
+    { "parameter": 1, "label": "DryLp" },
+    { "parameter": 2, "label": "Decay" },
+    { "parameter": 3, "label": "HdMix" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Pitch" },
+    { "parameter": 5, "label": "Stutr" },
+    { "parameter": 6, "label": "LoCut" }
+  ],
+  "file32": "VST/knotz-arm32.so",
+  "file64": "VST/knotz-arm64.so",
+  "description": "A looper you can cut and splice while it runs",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf",
+  "license": "MIT"
+}
